@@ -15,7 +15,3 @@ Puzzle generation and solving are designed with the fastest practical implementa
 - Knuth's Algorithm X used to efficiently solve puzzles when checking for uniqueness and validity.
 - Logical solving algorithm used to determine the human-level difficulty of a puzzle.
 
-
-#### \*AI Disclaimer\*
-No AI was used to write any code within the src directory. The test suite was written with AI and clearly has a number of issues that need addressing including code-coverage.
-
